@@ -1,0 +1,17 @@
+Datum;Typ;Wert;Notiz;ISIN;Stück;Gebühren;Steuern;ISIN2;Stück2
+2023-02-01T08:00:00;Einlage;2000.0;Max Mustermann;;;;;;
+2023-02-03T09:00:00;Kauf;-1000.0;Mustermann Tech;DE000MUSTER1;10.0;-1.0;;;
+2023-02-03T09:05:00;Kauf;-500.0;Beispiel Energie;DE000BEISP12;25.0;-1.0;;;
+2023-05-15T08:00:00;Einlage;1000.0;Max Mustermann;;;;;;
+2023-06-01T10:00:00;Kauf;-600.0;Mustermann Tech;DE000MUSTER1;5.0;-1.0;;;
+2023-09-11T11:00:00;Verkauf;560.0;Beispiel Energie;DE000BEISP12;25.0;-1.0;;;
+2023-11-20T07:00:00;Zinsen;12.0;Zinsen;;;;;;
+2023-12-05T10:00:00;Kauf;-800.0;Demo Motors;DE000DEMO123;40.0;-1.0;;;
+2024-01-15T08:00:00;Einlage;1500.0;Max Mustermann;;;;;;
+2024-02-12T07:00:00;Dividende;15.0;Mustermann Tech;DE000MUSTER1;;;-4.0;;
+2024-03-01T12:00:00;Entnahme;-300.0;Supermarkt;;;;;;
+2024-04-22T10:00:00;Verkauf;600.0;Demo Motors;DE000DEMO123;40.0;-1.0;;;
+2024-06-17T10:00:00;Verkauf;900.0;Mustermann Tech;DE000MUSTER1;8.0;-1.0;-25.0;;
+2024-07-01T07:00:00;Zinsen;20.0;Zinsen;;;;;;
+2024-09-10T12:00:00;Entnahme;-200.0;Tankstelle;;;;;;
+2024-10-07T10:00:00;Kauf;-400.0;Beispiel Energie;DE000BEISP12;18.0;-1.0;;;

@@ -1,0 +1,20 @@
+# Konfiguration des Portfolio-Benchmark-Tools.
+# Alles, was sich je nach Datenquelle/Annahme ändern kann, steht hier –
+# kein Hardcoding im Code.
+
+[etf]
+# iShares Core MSCI World, ISIN IE00B4L5Y983, EUR, thesaurierend.
+# Annahme: Total-Return-Näherung über den Kurs (keine separate Dividende).
+ticker = "EUNL.DE"
+name = "iShares Core MSCI World (EUNL.DE)"
+
+[pauschal]
+# Grobe Orientierungs-Renditen p.a. (NICHT die Hauptzahl).
+saetze = [0.06, 0.08]
+
+[steuer]
+# Optionaler Nachsteuer-Layer (nur via --steuer aktiv).
+sparerpauschbetrag_pro_jahr = 1000.0   # 1000 ledig / 2000 zusammenveranlagt
+kapest = 0.25                          # Kapitalertragsteuer
+soli = 0.055                           # Solidaritätszuschlag (auf die KapESt)
+kirchensteuer = 0.0                    # 0.0 = keine; sonst 0.08 (BY/BW) oder 0.09

@@ -1,0 +1,36 @@
+# === Persönliche Daten — niemals ins Repo ===
+# Inhalt von data/ und cache/ ignorieren, aber die leeren Ordner behalten,
+# damit das Tool nach einem frischen Clone direkt funktioniert.
+data/*
+!data/.gitkeep
+cache/*
+!cache/.gitkeep
+
+# Belt-and-suspenders: persönliche Datendateien auch außerhalb von data/
+*.xlsx
+*.csv
+*.pdf
+
+# ...aber den Beispiel-Dummy fürs Repo behalten (Demo ohne echte Daten)
+!examples/
+!examples/**
+
+# === Secrets / Credentials ===
+.env
+*.secret
+credentials*
+
+# === Python ===
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# === OS / Editor ===
+.DS_Store
+*.swp
+*.log
+.idea/
+.vscode/

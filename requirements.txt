@@ -1,0 +1,9 @@
+# Kern-Abhängigkeiten. XIRR und Config-Parsing sind bewusst eigenimplementiert
+# bzw. stdlib (tomllib), um Abhängigkeiten schlank zu halten.
+yfinance>=1.4        # historische + aktuelle EUNL.DE-Kurse
+openpyxl>=3.1        # Pfad A: Lesen der manuell gepflegten TR-Trading-XLSX
+
+# Pfad B: echter TradeRepublic-Export. pytr ist INOFFIZIELL (AGB-Graubereich),
+# nur lokal nutzen. Wird vom Nutzer interaktiv für den Datenexport ausgeführt,
+# nicht von der Berechnungslogik importiert.
+pytr==0.4.9          # erzeugt all_events.json + account_transactions.csv
